@@ -13,7 +13,7 @@
 | $$V_0 = V_a\cdot\frac{R_2\cdot (R_3+R_4)}{{R_2}\cdot{R_4}-{R_1}\cdot{R_3}} -V_b\cdot\frac{{R_3}\cdot(R_1+R_2)}{{R_2}\cdot{R_4}-{R_1}\cdot{R_3}}$$ |
 | $$V = \frac{V_a\cdot{R_2}\cdot{R_4} - V_b\cdot{R_1}\cdot{R_3}}{{R_2}\cdot{R_4}-{R_1}\cdot{R_3}}, I_a = \frac{R_3\cdot(V_a - V_b)}{{R_2}\cdot{R_4}-{R_1}\cdot{R_3}}, I_b = \frac{R_2\cdot(V_a - V_b)}{{R_2}\cdot{R_4}-{R_1}\cdot{R_3}}$$ |
 
-## The "singularly balanced feedback" case
+## The "critically balanced feedback" case
 
 A special case is encountered when $R_2/R_1 = R_3/R_4$, in which case the $R_1\cdot{R_3} - {R_2}\cdot{R_4}$ numerator i all of the above solutions becomes $0$. In this case, the only situation in which the opamp can make the voltages at its positive and negative inputs equal (with $V$) is when the $V_a$ and $V_b$ are equal one with the other (and the opamp is happily doing nothing, with a $V_0 = 0$ at its output).
 
