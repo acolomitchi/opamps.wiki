@@ -1,1 +1,1 @@
-* Generalized feedback on ideal opamp
+* Generalized feedback on ideal opamps
