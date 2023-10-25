@@ -46,4 +46,4 @@ The resistor value precision is something that can be worked around using potent
 | $$V_{load} = -V_i\cdot{R_{load}}\frac{R_2}{R_1\cdot{R_3}}$$ |
 
 
-
+**To Be Continued** - it looks like the strategy is to choose an $R_3$ around 1kR and then $R_1+R_2$ and $R_4+R_5$ in the 100kR range. I'll need to confirm it when I get the opamps I ordered
